@@ -1,4 +1,4 @@
-All group members who are part of Python learning process are required to follow course material as defined in below Youtube Video: https://www.youtube.com/watch?v=Vl0H-qTclOg
+All group members who are part of Excel learning process are required to follow course material as defined in below Youtube Video: https://www.youtube.com/watch?v=Vl0H-qTclOg
 
 Click on below link for Discord access: https://discord.gg/aA68DT3vyg
 
